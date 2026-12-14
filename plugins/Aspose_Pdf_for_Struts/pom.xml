@@ -8,7 +8,7 @@
 	<name>Aspose.Pdf for Struts 2 Example Webapp</name>
 	<url>http://www.aspose.com/java/pdf-component.aspx</url>
 	<properties>
-		<struts.version>7.1.1</struts.version>
+		<struts.version>7.5.0</struts.version>
 		<jakarta.servlet.version>6.0.0</jakarta.servlet.version>
 		<jakarta.jsp.version>3.1.1</jakarta.jsp.version>
 	</properties>
